@@ -1,1 +1,1 @@
-# Welcome to the sd-kotlin-talks wiki!
+# Welcome to the SD Kotlin wiki!
